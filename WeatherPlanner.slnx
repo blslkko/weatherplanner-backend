@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/WeatherPlanner.Api/WeatherPlanner.Api.csproj" />
+    <Project Path="src/WeatherPlanner.Core/WeatherPlanner.Core.csproj" />
+    <Project Path="src/WeatherPlanner.DataSources/WeatherPlanner.DataSources.csproj" />
+    <Project Path="src/WeatherPlanner.Infrastructure/WeatherPlanner.Infrastructure.csproj" />
+    <Project Path="src/WeatherPlanner.Plugins/WeatherPlanner.Plugins.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/WeatherPlanner.Tests/WeatherPlanner.Tests.csproj" />
+  </Folder>
+</Solution>

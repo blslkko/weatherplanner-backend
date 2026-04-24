@@ -1,0 +1,9 @@
+<Project>
+  <ItemGroup>
+    <Compile Remove="**/codex_obj/**/*.cs" />
+    <Compile Remove="**/objtmp/**/*.cs" />
+    <EmbeddedResource Remove="**/codex_obj/**" />
+    <None Remove="**/codex_obj/**" />
+    <Content Remove="**/codex_obj/**" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,84 @@
+[
+  {
+    "code": "beijing",
+    "displayName": "北京市",
+    "regionLevel": "municipality",
+    "aliases": ["北京", "beijing"],
+    "boundingBox": {
+      "minLatitude": 39.4,
+      "minLongitude": 115.7,
+      "maxLatitude": 41.1,
+      "maxLongitude": 117.4
+    },
+    "members": [
+      { "name": "东城区", "code": "dongcheng" },
+      { "name": "西城区", "code": "xicheng" },
+      { "name": "朝阳区", "code": "chaoyang" },
+      { "name": "海淀区", "code": "haidian" },
+      { "name": "丰台区", "code": "fengtai" },
+      { "name": "通州区", "code": "tongzhou" }
+    ]
+  },
+  {
+    "code": "shanghai",
+    "displayName": "上海市",
+    "regionLevel": "municipality",
+    "aliases": ["上海", "shanghai"],
+    "boundingBox": {
+      "minLatitude": 30.6,
+      "minLongitude": 120.8,
+      "maxLatitude": 31.9,
+      "maxLongitude": 122.2
+    },
+    "members": [
+      { "name": "黄浦区", "code": "huangpu" },
+      { "name": "徐汇区", "code": "xuhui" },
+      { "name": "长宁区", "code": "changning" },
+      { "name": "静安区", "code": "jingan" },
+      { "name": "浦东新区", "code": "pudong" },
+      { "name": "闵行区", "code": "minhang" }
+    ]
+  },
+  {
+    "code": "guangdong",
+    "displayName": "广东省",
+    "regionLevel": "province",
+    "aliases": ["广东", "guangdong"],
+    "boundingBox": {
+      "minLatitude": 20.0,
+      "minLongitude": 109.5,
+      "maxLatitude": 25.6,
+      "maxLongitude": 117.4
+    },
+    "members": [
+      { "name": "广州市", "code": "guangzhou" },
+      { "name": "深圳市", "code": "shenzhen" },
+      { "name": "珠海市", "code": "zhuhai" },
+      { "name": "佛山市", "code": "foshan" },
+      { "name": "东莞市", "code": "dongguan" },
+      { "name": "中山市", "code": "zhongshan" },
+      { "name": "汕头市", "code": "shantou" },
+      { "name": "湛江市", "code": "zhanjiang" }
+    ]
+  },
+  {
+    "code": "zhejiang",
+    "displayName": "浙江省",
+    "regionLevel": "province",
+    "aliases": ["浙江", "zhejiang"],
+    "boundingBox": {
+      "minLatitude": 27.0,
+      "minLongitude": 118.0,
+      "maxLatitude": 31.2,
+      "maxLongitude": 123.0
+    },
+    "members": [
+      { "name": "杭州市", "code": "hangzhou" },
+      { "name": "宁波市", "code": "ningbo" },
+      { "name": "温州市", "code": "wenzhou" },
+      { "name": "嘉兴市", "code": "jiaxing" },
+      { "name": "湖州市", "code": "huzhou" },
+      { "name": "绍兴市", "code": "shaoxing" }
+    ]
+  }
+]

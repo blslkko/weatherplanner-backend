@@ -1,0 +1,69 @@
+[
+  {
+    "code": "jingjinji",
+    "displayName": "京津冀",
+    "aliases": ["京津冀地区", "京津冀区域", "jingjinji"],
+    "resolutionMode": "member_union",
+    "members": [
+      { "name": "北京市", "code": "beijing" },
+      { "name": "天津市", "code": "tianjin" },
+      { "name": "石家庄市", "code": "shijiazhuang" },
+      { "name": "唐山市", "code": "tangshan" },
+      { "name": "秦皇岛市", "code": "qinhuangdao" },
+      { "name": "保定市", "code": "baoding" },
+      { "name": "廊坊市", "code": "langfang" },
+      { "name": "沧州市", "code": "cangzhou" }
+    ]
+  },
+  {
+    "code": "yangtze_delta",
+    "displayName": "长三角",
+    "aliases": ["长三角地区", "长江三角洲", "changsanjiao"],
+    "resolutionMode": "member_union",
+    "members": [
+      { "name": "上海市", "code": "shanghai" },
+      { "name": "南京市", "code": "nanjing" },
+      { "name": "苏州市", "code": "suzhou" },
+      { "name": "无锡市", "code": "wuxi" },
+      { "name": "常州市", "code": "changzhou" },
+      { "name": "南通市", "code": "nantong" },
+      { "name": "杭州市", "code": "hangzhou" },
+      { "name": "宁波市", "code": "ningbo" },
+      { "name": "嘉兴市", "code": "jiaxing" },
+      { "name": "湖州市", "code": "huzhou" },
+      { "name": "绍兴市", "code": "shaoxing" },
+      { "name": "合肥市", "code": "hefei" }
+    ]
+  },
+  {
+    "code": "pearl_river_delta",
+    "displayName": "珠三角",
+    "aliases": ["珠三角地区", "珠江三角洲", "zhusanjiao"],
+    "resolutionMode": "member_union",
+    "members": [
+      { "name": "广州市", "code": "guangzhou" },
+      { "name": "深圳市", "code": "shenzhen" },
+      { "name": "珠海市", "code": "zhuhai" },
+      { "name": "佛山市", "code": "foshan" },
+      { "name": "惠州市", "code": "huizhou" },
+      { "name": "东莞市", "code": "dongguan" },
+      { "name": "中山市", "code": "zhongshan" },
+      { "name": "江门市", "code": "jiangmen" },
+      { "name": "肇庆市", "code": "zhaoqing" }
+    ]
+  },
+  {
+    "code": "north_china",
+    "displayName": "华北",
+    "aliases": ["华北地区", "huabei"],
+    "resolutionMode": "member_union",
+    "members": [
+      { "name": "北京市", "code": "beijing" },
+      { "name": "天津市", "code": "tianjin" },
+      { "name": "石家庄市", "code": "shijiazhuang" },
+      { "name": "太原市", "code": "taiyuan" },
+      { "name": "呼和浩特市", "code": "huhehaote" },
+      { "name": "济南市", "code": "jinan" }
+    ]
+  }
+]

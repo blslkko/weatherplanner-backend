@@ -1,0 +1,46 @@
+{
+  "type": "Feature",
+  "properties": {
+    "code": "beijing",
+    "displayName": "Beijing Municipality",
+    "aliases": [
+      "beijing",
+      "\u5317\u4eac",
+      "\u5317\u4eac\u5e02"
+    ],
+    "regionType": "administrative",
+    "regionLevel": "municipality",
+    "members": [
+      {
+        "code": "dongcheng",
+        "name": "Dongcheng",
+        "latitude": 39.9288,
+        "longitude": 116.416
+      },
+      {
+        "code": "xicheng",
+        "name": "Xicheng",
+        "latitude": 39.9123,
+        "longitude": 116.3659
+      },
+      {
+        "code": "chaoyang",
+        "name": "Chaoyang",
+        "latitude": 39.9219,
+        "longitude": 116.4436
+      }
+    ]
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [ 115.4168, 39.4421 ],
+        [ 117.5083, 39.4421 ],
+        [ 117.5083, 41.0600 ],
+        [ 115.4168, 41.0600 ],
+        [ 115.4168, 39.4421 ]
+      ]
+    ]
+  }
+}
