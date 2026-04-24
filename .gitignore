@@ -27,6 +27,7 @@ codex_*/
 src/WeatherPlanner.Api/App_Data/
 src/WeatherPlanner.Api/bin/
 src/WeatherPlanner.Api/obj/
+src/WeatherPlanner.Api/objtmp/
 tests/WeatherPlanner.Tests/bin/
 tests/WeatherPlanner.Tests/obj/
 
